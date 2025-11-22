@@ -1,0 +1,26 @@
+.single-task {
+  padding: 20px 5px;
+  border: 2px solid #f0f0f0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.task-title-desc {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background-color: aqua;
+}
+
+.task-priority-delete {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  border-width: 8px;
+  border-color: red;
+}

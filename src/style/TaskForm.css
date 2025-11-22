@@ -1,0 +1,233 @@
+.taskContainer {
+  width: 30%;
+  height: 80%;
+  border: 1px solid black;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  position: relative;
+  min-width: 280px;
+}
+
+.taskListContainer {
+  width: 100%;
+  background-color: "#f5f5f5";
+flex: 1,
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.taskList {
+  
+  overflow-y: scroll;
+  flex: 1;
+}
+
+.taskList::-webkit-scrollbar {
+  display: none;
+}
+.taskList {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.addTaskBtn {
+  position: absolute;
+  bottom: 4%;
+  right: 4%;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: lightgreen;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.customModalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.customModal {
+  background: white;
+  width: 90%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.25s ease;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  cursor: pointer;
+}
+
+.customModal input,
+.customModal textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.titleWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+
+.PriorityWrapper {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+
+  margin-bottom: 10px;
+}
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 12px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.submitBtn:hover {
+  background: #145a9e;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*
+ RESPONSIVE DESIGN BREAKPOINTS
+*/
+
+@media (max-width: 1300px) {
+  .taskContainer {
+    width: 40%;
+    height: 80%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .taskContainer {
+    width: 50%;
+    height: 85%;
+  }
+
+  .addTaskBtn {
+    width: 45px;
+    height: 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  .taskContainer {
+    width: 70%;
+    height: 85%;
+    border-width: 1px;
+  }
+
+  .addTaskBtn {
+    width: 42px;
+    height: 42px;
+    bottom: 3%;
+    right: 3%;
+  }
+}
+
+@media (max-width: 600px) {
+  .taskContainer {
+    width: 90%;
+    height: 90%;
+    border-width: 1px;
+  }
+
+  .addTaskBtn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .customModal {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .customModal input,
+  .customModal textarea {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .taskContainer {
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .addTaskBtn {
+    width: 38px;
+    height: 38px;
+    bottom: 3%;
+    right: 3%;
+  }
+
+  .customModal {
+    width: 95%;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 350px) {
+  .customModal {
+    padding: 10px;
+  }
+
+  .submitBtn {
+    padding: 10px;
+    font-size: 14px;
+  }
+}
